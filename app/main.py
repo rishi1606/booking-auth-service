@@ -13,6 +13,8 @@ from app.models import User
 
 
 
+import utils.transport
+import utils.session
 # 'app' is an instance of the FastAPI class.
 # This 'app' object represents our actual web application.
 # It handles incoming HTTP requests, routes them to the correct functions, 
